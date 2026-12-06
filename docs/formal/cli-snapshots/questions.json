@@ -1,0 +1,39 @@
+{
+  "project_id": "6c4f7983-e5c9-4055-85c3-94ed5e2d9080",
+  "task": {
+    "project_id": "6c4f7983-e5c9-4055-85c3-94ed5e2d9080",
+    "agent_task_id": "da10a422-ea48-4b47-a452-2bd87f283548",
+    "status": "OUT_OF_BUDGET",
+    "budget_failure_reason": 1,
+    "created_at": "2026-12-06T12:18:38.927158+00:00",
+    "last_updated_at": "2026-12-06T14:53:43.670930+00:00",
+    "started_at": "2026-12-06T12:18:42.311672+00:00",
+    "percent_complete": null,
+    "file_name": "proj.tar.gz",
+    "description": "This is the MoonSeal ML-DSA-65 (FIPS 204) signa...",
+    "output_summary": "This run stopped because your organization does not have enough Credits left. Buy credits, then send a follow-up.",
+    "read_only": false,
+    "budget_failure_reason_name": "OUT_OF_CREDITS"
+  },
+  "questions": [
+    {
+      "question_id": "3d6a1cf7-6ca8-5f4e-b704-6e9b9d60cd84",
+      "event_id": "ba0b3747-a12f-5049-a375-27220b134300",
+      "project_id": "6c4f7983-e5c9-4055-85c3-94ed5e2d9080",
+      "agent_task_id": "da10a422-ea48-4b47-a452-2bd87f283548",
+      "content": "Scope question for P4 (the src/lib.rs IX_PREP vs mldsa65::verify consistency). P1\u2013P3 only touch your own code in src/mldsa65.rs. P4 goes through `process`, and on its accept path also through `mu`/`sample_in_ball`. Those call third-party crates: `solana_program::hash::hashv` (solana-sha256-hasher 2.2.1 / sha2 0.10.9), `msg!` (solana-msg 2.2.1), `AccountInfo::try_borrow_mut_data` (solana-account-info 2.2.1) and the SHAKE functions of sha3 0.10.9 (keccak 0.1.6). Do you want only your supplied code verified, or the library code too? Until you answer, I'll go with \"supplied code only\". In that case the behaviour of these library calls is stated as explicit assumptions: they don't panic in ways that matter, they don't touch the account data except through the returned borrow, and they return well-formed values.",
+      "suggestions": [
+        "Supplied code only (faster and cheaper)",
+        "Also verify libraries (can catch bugs across the dependency stack): sha3 0.10.9 / keccak 0.1.6, sha2 0.10.9, solana-account-info / solana-msg / solana-sha256-hasher 2.2.1"
+      ],
+      "response": "Supplied code only (faster and cheaper)",
+      "created_at": "2026-12-06T12:23:37.070420+00:00",
+      "updated_at": "2026-12-06T12:24:16.034097+00:00",
+      "blocking_since": null,
+      "ever_awaited": false,
+      "answered_at": "2026-12-06T12:24:16.034097+00:00",
+      "ignored_at": null,
+      "state": "ANSWERED"
+    }
+  ]
+}

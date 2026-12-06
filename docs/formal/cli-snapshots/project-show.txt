@@ -1,0 +1,111 @@
+{
+  "project_id": "6c4f7983-e5c9-4055-85c3-94ed5e2d9080",
+  "project": {
+    "project_id": "6c4f7983-e5c9-4055-85c3-94ed5e2d9080",
+    "created_at": "2026-12-06T12:18:38.903396+00:00",
+    "last_updated": "2026-12-06T14:53:43.678990+00:00",
+    "name": "moonseal-mldsa65-bounds",
+    "status": 2,
+    "latest_run_status": "OUT_OF_BUDGET",
+    "has_input": true,
+    "has_files": true,
+    "archived_at": null,
+    "status_name": "IDLE"
+  },
+  "task": {
+    "project_id": "6c4f7983-e5c9-4055-85c3-94ed5e2d9080",
+    "agent_task_id": "da10a422-ea48-4b47-a452-2bd87f283548",
+    "status": "OUT_OF_BUDGET",
+    "budget_failure_reason": 1,
+    "created_at": "2026-12-06T12:18:38.927158+00:00",
+    "last_updated_at": "2026-12-06T14:53:43.670930+00:00",
+    "started_at": "2026-12-06T12:18:42.311672+00:00",
+    "percent_complete": null,
+    "file_name": "proj.tar.gz",
+    "description": "This is the MoonSeal ML-DSA-65 (FIPS 204) signa...",
+    "output_summary": "This run stopped because your organization does not have enough Credits left. Buy credits, then send a follow-up.",
+    "read_only": false,
+    "budget_failure_reason_name": "OUT_OF_CREDITS"
+  },
+  "web_url": "https://aristotle.harmonic.fun/projects/6c4f7983-e5c9-4055-85c3-94ed5e2d9080",
+  "events": [],
+  "result_path": null,
+  "property_counts": {
+    "proved": 0,
+    "refuted": 0,
+    "in_progress": 0,
+    "unresolved": 1,
+    "unchecked": 3
+  },
+  "requested_counts": {
+    "proved": 0,
+    "refuted": 0,
+    "in_progress": 0,
+    "unresolved": 1,
+    "unchecked": 3
+  },
+  "properties": [
+    {
+      "declaration_id": "p4-prep-vs-verify",
+      "name": "process.ix_prep_rejection_matches_verify",
+      "status": 6,
+      "failure_reason": 1,
+      "evidence": null,
+      "evidence_message": null,
+      "unchecked": false,
+      "source": 2,
+      "artifact_paths": [],
+      "status_name": "FAILED",
+      "failure_reason_name": "OUT_OF_BUDGET",
+      "source_name": "USER",
+      "outcome": "unresolved"
+    },
+    {
+      "declaration_id": "p3-no-overflow",
+      "name": "Spec.decoding_no_overflow_spec",
+      "status": 3,
+      "failure_reason": null,
+      "evidence": null,
+      "evidence_message": null,
+      "unchecked": true,
+      "source": 2,
+      "artifact_paths": [],
+      "status_name": "PROVED",
+      "failure_reason_name": null,
+      "source_name": "USER",
+      "outcome": "unchecked"
+    },
+    {
+      "declaration_id": "p2-hint-unpack-fips204",
+      "name": "Spec.hint_unpack_spec",
+      "status": 3,
+      "failure_reason": null,
+      "evidence": null,
+      "evidence_message": null,
+      "unchecked": true,
+      "source": 2,
+      "artifact_paths": [],
+      "status_name": "PROVED",
+      "failure_reason_name": null,
+      "source_name": "USER",
+      "outcome": "unchecked"
+    },
+    {
+      "declaration_id": "p1-decode-z-norm-check",
+      "name": "Spec.decode_z_spec",
+      "status": 3,
+      "failure_reason": null,
+      "evidence": null,
+      "evidence_message": null,
+      "unchecked": true,
+      "source": 2,
+      "artifact_paths": [],
+      "status_name": "PROVED",
+      "failure_reason_name": null,
+      "source_name": "USER",
+      "outcome": "unchecked"
+    }
+  ]
+}
+Get the project's files with:
+  aristotle download 6c4f7983-e5c9-4055-85c3-94ed5e2d9080
